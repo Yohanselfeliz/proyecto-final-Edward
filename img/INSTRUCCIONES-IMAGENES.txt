@@ -1,0 +1,15 @@
+GUIA DE IMAGENES PARA BALBOA GYM (GUARDAR EN ESTA CARPETA img/):
+Guarda tus imagenes aqui usando exactamente estos nombres en minusculas:
+
+1. hero-gym.jpg             -> Imagen principal en index.html
+2. servicio-pesas.jpg       -> Tarjeta 1 en index.html
+3. servicio-funcional.jpg   -> Tarjeta 2 en index.html
+4. servicio-coaching.jpg    -> Tarjeta 3 en index.html
+5. nosotros-gym.jpg         -> Imagen en nosotros.html
+6. plan-mensual.jpg         -> Plan 1 en catalogo.html
+7. plan-pro.jpg             -> Plan 2 en catalogo.html
+8. plan-vip.jpg             -> Plan 3 en catalogo.html
+9. plan-boxeo.jpg           -> Plan 4 en catalogo.html
+10. plan-personalizado.jpg  -> Plan 5 en catalogo.html
+11. plan-pareja.jpg         -> Plan 6 en catalogo.html
+12. mapa-ubicacion.jpg      -> Imagen de ubicacion en contacto.html
